@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>School Dashboard</title>
+  <link rel="stylesheet" href="home.css">
+  <style>body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-title {
+  margin: 30px 0 15px;
+  color: #333;
+}
+
+/* Summary cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  font-size: 18px;
+  color: #111;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2E9E45;
+}
+
+/* Grids */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.box {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.box span {
+  display: block;
+  margin-top: 5px;
+  font-weight: normal;
+  color: #555;
+}</style>
+</head>
+<body>
+
+  <div class="container">
+    <img src="M.png "style="width:75px;height:auto;margin-left:120px;">
+    <h1>School Overview</h1>
+
+    <!-- Summary cards -->
+    <div class="cards">
+      <div class="card">
+        <h2>Total Students</h2>
+        <p>480</p>
+      </div>
+
+      <div class="card">
+        <h2>Total Classes</h2>
+        <p>12</p>
+      </div>
+
+      <div class="card">
+        <h2>Total Teachers</h2>
+        <p>25</p>
+      </div>
+    </div>
+
+    <!-- Term-based section -->
+    <h2 class="section-title">By Term</h2>
+    <div class="grid">
+      <div class="box">Term 1<br><span>160 Students</span></div>
+      <div class="box">Term 2<br><span>170 Students</span></div>
+      <div class="box">Term 3<br><span>150 Students</span></div>
+    </div>
+
+    <!-- Year-based section -->
+    <h2 class="section-title">By Year</h2>
+    <div class="grid">
+      <div class="box">Year 1<br><span>240 Students</span></div>
+      <div class="box">Year 2<br><span>240 Students</span></div>
+    </div>
+
+    <!-- Form-based section -->
+    <h2 class="section-title">By Form</h2>
+    <div class="grid">
+      <div class="box">Form 1<br><span>120 Students</span></div>
+      <div class="box">Form 2<br><span>120 Students</span></div>
+      <div class="box">Form 3<br><span>120 Students</span></div>
+      <div class="box">Form 4<br><span>120 Students</span></div>
+    </div>
+
+  </div>
+
+</body>
+</html>

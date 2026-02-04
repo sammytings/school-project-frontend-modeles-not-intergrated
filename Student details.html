@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+  <style>/* ===== Base ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #eef1f4;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+/* ===== Form Container ===== */
+form {
+  max-width: 820px;
+  margin: auto;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* ===== Section Titles ===== */
+h3 {
+  margin-top: 25px;
+  margin-bottom: 15px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #1f2937;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 6px;
+}
+
+/* ===== Labels ===== */
+label {
+  font-size: 14px;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 5px;
+  color: #374151;
+}
+
+/* ===== Inputs ===== */
+input[type="text"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #cfd4da;
+  border-radius: 5px;
+  font-size: 14px;
+  background: #fafafa;
+  transition: border-color 0.2s ease;
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+}
+
+/* ===== File Inputs ===== */
+input[type="file"] {
+  width: 100%;
+  padding: 7px;
+  font-size: 13px;
+  border: 1px dashed #cfd4da;
+  border-radius: 5px;
+  background: #f9fafb;
+  cursor: pointer;
+}
+
+input[type="file"]::-webkit-file-upload-button {
+  background: #e5e7eb;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="file"]::-webkit-file-upload-button:hover {
+  background: #d1d5db;
+}
+
+/* ===== Spacing ===== */
+br {
+  display: none;
+}
+
+form > * {
+  margin-bottom: 14px;
+}
+
+/* ===== Submit Button ===== */
+button[type="submit"] {
+  margin-top: 20px;
+  padding: 10px 18px;
+  background: #2E9E45;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background: #2E9E45;
+}
+
+/* ===== Small Screen ===== */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  form {
+    padding: 18px;
+  }
+}</style>
+</head>
+<body>
+
+<form method="post" enctype="multipart/form-data">
+
+  <!-- STUDENT DETAILS -->
+  <h3>Student Details</h3>
+
+  <label>First Name:</label><br>
+  <input type="text" id="Fname"name="first_name"><br><br>
+
+  <label>Middle Name:</label><br>
+  <input type="text" name="middle_name"><br><br>
+
+  <label>Surname:</label><br>
+  <input type="text" id="Mname"name="surname"><br><br>
+
+  <label>Last Name:</label><br>
+  <input type="text" id="Lname"name="last_name"><br><br>
+
+  <label>Admission Number:</label><br>
+  <input type="text" id="admno"name="admission_number"><br><br>
+
+  <label>Gender:</label><br>
+  <select name="student_gender">
+    <option value="">Select Gender</option>
+    <option value="male">Male</option>
+    <option value="female">Female</option>
+  </select><br><br>
+
+  <label>Date of Joining:</label><br>
+  <input type="date" name="date_of_joining"><br><br>
+
+  <label>Class:</label><br>
+  <input type="text" name="class"><br><br>
+
+  <label>Status:</label><br>
+  <select name="status">
+    <option value="">Select Status</option>
+    <option value="active">Active</option>
+    <option value="inactive">Inactive</option>
+  </select><br><br>
+
+  <label>Disability Status:</label><br>
+  <select name="disability_status">
+    <option value="">Select</option>
+    <option value="abled">Abled</option>
+    <option value="disabled">Disabled</option>
+  </select><br><br>
+
+  <label>Birth Certificate (Upload):</label><br>
+  <input type="file" name="birth_certificate"><br><br>
+
+  <label>Student Passport Photo (Upload):</label><br>
+  <input type="file" name="student_passport"><br><br>
+
+  <!-- PARENT DETAILS -->
+  <h3>Parent / Guardian Details</h3>
+
+  <label>Parent Name:</label><br>
+  <input type="text" name="parent_name"><br><br>
+
+  <label>Parent ID Number:</label><br>
+  <input type="text" name="parent_id"><br><br>
+
+  <label>Parent Gender:</label><br>
+  <select name="parent_gender">
+    <option value="">Select Gender</option>
+    <option value="male">Male</option>
+    <option value="female">Female</option>
+  </select><br><br>
+
+  <label>Parent ID Copy (Upload):</label><br>
+  <input type="file" name="parent_id_copy"><br><br>
+
+  <label>Parent Passport Photo (Upload):</label><br>
+  <input type="file" name="parent_passport"><br><br>
+
+  <button type="submit">Submit</button>
+
+</form>
+<script>
+  
+</script>
+
+</body>
+</html>

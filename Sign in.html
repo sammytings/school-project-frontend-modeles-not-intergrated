@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>St Pauls School</title>
+
+  <style>
+
+    /* ===== BODY & BACKGROUND ===== */
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+
+      /* Background Image */
+      background: url("cover.jpg") no-repeat center center/cover;
+      position: relative;
+    }
+
+    /* Blur Overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+
+      backdrop-filter: blur(6px);
+      background: rgba(0, 0, 0, 0.3);
+      z-index: -1;
+    }
+
+    /* ===== FORM CARD ===== */
+    form {
+      width: 330px;
+      margin: 60px auto;
+      padding: 25px;
+
+      background: rgba(255, 255, 255, 0.95);
+
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      border-radius: 10px;
+
+      backdrop-filter: blur(3px);
+    }
+
+    /* ===== LOGO ===== */
+    img {
+      display: block;
+      margin: 0 auto 10px;
+      max-width: 120px;
+    }
+
+    /* ===== TITLE ===== */
+    h1 {
+      text-align: center;
+      color: #222;
+      margin-bottom: 15px;
+      text-transform: capitalize;
+    }
+
+    /* ===== LABELS ===== */
+    label {
+      font-size: 14px;
+      margin-top: 12px;
+      display: block;
+      font-weight: bold;
+    }
+
+    /* ===== INPUTS ===== */
+    input {
+      width: 100%;
+      padding: 9px;
+      margin-top: 4px;
+
+      border-radius: 5px;
+      border: 1px solid #ccc;
+
+      box-sizing: border-box;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #2E9E45;
+      box-shadow: 0 0 5px rgba(46, 158, 69, 0.4);
+    }
+
+    /* ===== BUTTON ===== */
+    button {
+      background-color: #2E9E45;
+      color: #fff;
+
+      border: none;
+      width: 100%;
+
+      margin-top: 18px;
+      padding: 12px;
+
+      border-radius: 6px;
+      font-weight: bold;
+      text-transform: uppercase;
+      cursor: pointer;
+
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #24823A;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(46, 158, 69, 0.35);
+    }
+
+    button:active {
+      transform: translateY(0);
+      box-shadow: 0 3px 8px rgba(46, 158, 69, 0.25);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <form onsubmit="signin(event)">
+
+    <!-- Logo -->
+    <img src="M.png" alt="Logo">
+
+    <h1>St Pauls School</h1>
+
+    <!-- Email -->
+    <label for="gmail">Email</label>
+    <input type="email" id="gmail" required>
+
+    <!-- Reg No -->
+    <label for="freg">Reg No</label>
+    <input type="number" id="freg" required>
+
+    <!-- Password -->
+    <label for="fpassword">Password</label>
+    <input type="password" id="fpassword" required>
+
+    <!-- Confirm -->
+    <label for="confirmpass">Confirm Password</label>
+    <input type="password" id="confirmpass" required>
+
+    <button type="submit">Sign In</button>
+
+  </form>
+
+
+  <script>
+
+    function signin(event) {
+
+      event.preventDefault();
+
+      let gmail = document.getElementById("gmail").value.trim();
+      let reg = document.getElementById("freg").value.trim();
+      let password = document.getElementById("fpassword").value.trim();
+      let confirmpass = document.getElementById("confirmpass").value.trim();
+
+      if (!gmail || !reg || !password || !confirmpass) {
+        alert("Please fill in all fields");
+        return;
+      }
+
+      if (password.length < 6) {
+        alert("Password is too short (min 6 characters)");
+        return;
+      }
+
+      if (password !== confirmpass) {
+        alert("Password mismatch");
+        return;
+      }
+
+      alert("Sign in successful");
+
+      window.location.href = "Dashboard.html";
+    }
+
+  </script>
+
+</body>
+</html>
